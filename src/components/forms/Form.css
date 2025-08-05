@@ -1,0 +1,16 @@
+.mb-5 input{
+    height: 100px;
+}
+.form-wrapper{
+   padding: 40px;
+   background-color: #0152e326;
+   border-radius: 10px;
+}
+.form-wrapper h1{
+    color: #0152e3fa;
+    text-align: center;
+}
+.form-wrapper button{
+    background-color: #0152e3fa;
+    border-color: #0152e3fa;
+}

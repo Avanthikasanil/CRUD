@@ -1,0 +1,18 @@
+.edit{ 
+    background-color: #0152e326;
+    padding: 40px;
+    border-radius: 10px;
+}
+.Edit-wrap h1{
+    font-family: poppins;
+    color: #0152e3fa;
+    text-align: center;
+}
+.Edit-wrap button{
+    background-color: #0152e3fa;
+}
+.custom-modal .modal-backdrop.show {
+  background-color: rgba(0, 0, 0, 0) !important; /* fully transparent */
+}
+
+

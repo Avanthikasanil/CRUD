@@ -1,0 +1,30 @@
+/* Fullscreen background */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Centering the login modal */
+.login {
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.login h1{
+    font-size: 30px;
+    padding-bottom: 4px;
+}
+.login form {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 500px;
+  margin-top: 200px;
+}
+.mb-4 input{
+    background-color: #0152e326;
+}

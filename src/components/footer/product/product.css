@@ -1,0 +1,73 @@
+.head-pro{
+    font-family: sans-serif;
+    font-size: 30px;
+    margin-top: 150px;
+}
+.head-pro button{
+    height: 50px;
+    width: 185px;
+    border: none;
+    border-radius: 5px;
+    background-color: #0152e3fa;
+    box-shadow: 0px 5px 8px rgba(0, 0, 0, 0.2);
+}
+.head-pro a{
+    text-decoration: none;
+    color: white;
+    font-family: sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+.card-img-top {
+  height: 150px;      
+  object-fit: contain; 
+  padding: 10px;
+}
+.view-button button{
+  width: 250px;
+  margin-top: 10px;
+}
+.action-button{
+  margin-top: 10px;
+  display: flex;
+  gap: 5px;
+}
+.action-button button{
+  width: 123px;
+}
+.product-list{
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  gap: 50px;
+}
+.card-wrapper{
+  padding: 30px;
+  background-color: #0152e326;
+  border-radius: 10px;
+}
+.body{
+  padding: 70px;
+}
+.custom-modal-width {
+  max-width: 900px !important;
+  width: 100% !important;
+}
+.viewproduct{
+  display: flex;
+  gap: 50px;
+}
+@media (max-width: 576px) {
+  .product-list{
+    display: flex;
+    flex-direction: column;
+  }
+}
+@media screen and (min-width: 577px) and (max-width: 768px) {
+  .product-list{
+    display: grid;
+    grid-template-columns: auto auto;
+  }
+}
+
+
+
